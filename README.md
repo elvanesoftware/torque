@@ -4,7 +4,8 @@ A PC optimizer for Windows 10 and 11, by Elvane Software.
 
 **[Download Torque](https://github.com/elvanesoftware/torque/releases/latest/download/Torque-Setup.exe)**
 
-- 50 tweaks. Each one says what you get and what it costs.
+- One button that boosts processor, graphics and memory, and puts your settings back when you stop it.
+- 75 tweaks. Each one says what you get and what it costs.
 - You see every change before it is made. The old value is saved first, so tweaks can be undone in History.
 - Game Mode boosts a game while you play and puts the settings back when you close it.
 - Presets, startup apps, removing preinstalled apps, network and disk tests, and Windows' own repair tools.
